@@ -5,4 +5,4 @@ Add support for subvolumes
 
 ### userdel
   - remove subvolume iff `/home/{user}` is a subvolume
-  - no switch requires
+  - no switch required
