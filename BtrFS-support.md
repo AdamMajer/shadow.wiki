@@ -4,5 +4,5 @@ Add support for subvolumes
   - `--btrfs-home-subvolume` - create a subvolume iff `/home` is on btrfs
 
 ### userdel
-  - remove subvolume iff `/home/{user}` is a subvolume
+  - remove subvolume iff `/home/{user}` is a subvolume and deleting home directory
   - no switch required
