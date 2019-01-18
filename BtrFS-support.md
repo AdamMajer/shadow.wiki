@@ -1,8 +1,8 @@
 Add support for subvolumes
 
-useradd
+### useradd
   - `--btrfs-home-subvolume` - create a subvolume iff `/home` is on btrfs
 
-userdel
+### userdel
   - remove subvolume iff `/home/{user}` is a subvolume
   - no switch requires
